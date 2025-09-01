@@ -13,6 +13,6 @@ on ImMobile next startup, you will see a shortcut on the Home grid for easy acce
 
 ## Guides
 
-- Input & Ports/Players
-- TouchPad Customization
-- Extension Settings
+- [Input/Ports](https://github.com/basharast/ImLibretro/wiki/Input)
+- [TouchPad](https://github.com/basharast/ImLibretro/wiki/TouchPad)
+- [Settings](https://github.com/basharast/ImLibretro/wiki/Settings)
