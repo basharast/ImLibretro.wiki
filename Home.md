@@ -11,6 +11,8 @@ click on the bolt icon to start it, then go to `Library` and toggle the UI
 
 on ImMobile next startup, you will see a shortcut on the Home grid for easy access
 
+If you faced any issue at the initial phase, checkout [Issues & Fixes](https://github.com/basharast/ImLibretro/wiki/Issues)
+
 ## Guides
 
 - [Input/Ports](https://github.com/basharast/ImLibretro/wiki/Input)
