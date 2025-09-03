@@ -10,7 +10,7 @@ if the issue persist, then:
 - Move it to `LocalState`
 - Extract the file
 
-Attached File: [Libretro.zip](https://github.com/user-attachments/files/22125505/Libretro.zip)
+**Attached File:** [Libretro.zip](https://github.com/user-attachments/files/22125505/Libretro.zip)
 
 Below short video explain how to do that
 
