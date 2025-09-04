@@ -1,4 +1,4 @@
-### Cannot Download Assets?
+## Cannot Download Assets?
 
 Those get downloaded first, 
 the error must be related to network or something like this
@@ -16,5 +16,11 @@ Below short video explain how to do that
 
 https://github.com/user-attachments/assets/9b79733b-fbf9-457a-be41-b4911e7ce2f5
 
+---
 
+## FPS Drop
+When emulation speed drop for no reason, send the whole app to the background then bring it back (do this multiple times)
 
+## Timing
+The emulation set to be precise for core timing/FPS, this options available in the general settings or in-game settings
+when you turn that off, the UI will keep render at 60FPS and don't wait or throttle to respect core frames.. this may prevent UI slow down and increase FPS.. but always better to keep it on if no issues.
