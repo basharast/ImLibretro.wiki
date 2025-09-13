@@ -1,6 +1,6 @@
 The touch controller usually look like
 
-<img width="498" height="322" alt="image" src="https://github.com/user-attachments/assets/450c999f-7240-4095-8645-3a25298833dc" />
+<img width="498" alt="image" src="https://github.com/user-attachments/assets/450c999f-7240-4095-8645-3a25298833dc" />
 
 however, you can adjust it as wish
 
