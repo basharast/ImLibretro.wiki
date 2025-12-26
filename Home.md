@@ -22,12 +22,36 @@ If you faced any issue at the initial phase, checkout [Issues & Fixes](https://g
 - [PSX Cores](https://github.com/basharast/ImLibretro/wiki/PSX-Cores)
 - [Issues & Fixes](https://github.com/basharast/ImLibretro/wiki/Issues)
 
-## ⚠️ Files Access
+## ✨ Tips & Solutions
 
-Not all cores can access outside ImMobile `LocalState` folder
+1️⃣ Performance drop, or the core start slow, 
 
-when you want to load as example `iso` or `img` with cores like DOSBox-Pure
+✅ Solution (Perf-Drop)
 
-better to move the file to the `LocalState` folder or it may fail to load
+Don't try to stop and reload, just send ImMobile to the background then bring it back.. <do this multiple times>.
 
-this limitation will be addressed in future releases but that may take time.
+---
+
+2️⃣ SDCard not showing roms
+
+✅ Solution (Access)
+
+ImMobile expect to use Add Access to gain full read of the SDCard
+
+Add Access  exists at the top list of the files browser 
+
+Restart ImMobile Required after Add Access
+
+---
+
+3️⃣ Access the ROM/ISO outside LocalState (App data)
+
+✅ Solution (Access)
+
+Not all cores can reach files outside app data, 
+
+Ensure to move the file to LocalState, such as Libretro/games, 
+
+BUT try first to load before moving as many cores has VFS support.
+
+This solution not required if you have RootAccess enabled
