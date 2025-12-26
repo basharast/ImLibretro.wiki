@@ -19,6 +19,7 @@ If you faced any issue at the initial phase, checkout [Issues & Fixes](https://g
 - [TouchPad](https://github.com/basharast/ImLibretro/wiki/TouchPad)
 - [Settings](https://github.com/basharast/ImLibretro/wiki/Settings)
 - [MemCard](https://github.com/basharast/ImLibretro/wiki/MemCard)
+- [PSX Cores](https://github.com/basharast/ImLibretro/wiki/PSX-Cores)
 - [Issues & Fixes](https://github.com/basharast/ImLibretro/wiki/Issues)
 
 ## ⚠️ Files Access
