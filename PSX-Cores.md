@@ -22,10 +22,15 @@ Understanding PCSX-ReARMed Cores
 🛠 Compatibility
 =================
 Some games may act in odd way (rare cases),
-ON W10M turn on Mixed Instructions at core's options.
 
-ON WP8.1 it's a bit tricky, before you start the game disable (Recompiler) at options
+### W10M
+ON W10M turn on Mixed Instructions at the end of core options, DON'T use it on WP8.1.
+
+### WP8.1
+ON WP8.1 it's a bit tricky.. before you start the game disable (Recompiler) at options
+
 once game started and passed the part that has issue, re-enable (Recompiler) in-game,
+
 to avoid this issue each time on WP8.1 ensure to save state after the part the has issue.
 
 ✨ Upscaler
