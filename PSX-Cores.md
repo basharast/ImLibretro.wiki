@@ -42,3 +42,24 @@ Options -> Video -> Dithering Pattern
 
 Upscale [NEON]
 Options -> GPU Plugin -> Enhanced Resolution
+
+🎮 Content
+===============
+Avoid full-dump .BIN / CUE (usually much larger).
+
+Use .CHD or .PBP to save storage.
+
+Size examples:
+
+```
++----------------------+----------+----------+
+| Game                 | CHD      | BIN      |
++----------------------+----------+----------+
+| Need for Speed       | ~400 MB  | ~630 MB  |
+| Worms Armageddon     | ~270 MB  | ~530 MB  |
+| Silent Hill          | ~290 MB  | ~590 MB  |
+| Metal Gear Solid     | ~390 MB  | ~680 MB  |
++----------------------+----------+----------+
+```
+
+CHD/PBP can sometimes have minor artifacts, but if they work for you, they're usually the better option.
