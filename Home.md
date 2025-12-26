@@ -18,6 +18,7 @@ If you faced any issue at the initial phase, checkout [Issues & Fixes](https://g
 - [Input/Ports](https://github.com/basharast/ImLibretro/wiki/Input)
 - [TouchPad](https://github.com/basharast/ImLibretro/wiki/TouchPad)
 - [Settings](https://github.com/basharast/ImLibretro/wiki/Settings)
+- [MemCard](https://github.com/basharast/ImLibretro/wiki/MemCard)
 - [Issues & Fixes](https://github.com/basharast/ImLibretro/wiki/Issues)
 
 ## ⚠️ Files Access
