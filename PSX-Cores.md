@@ -63,3 +63,16 @@ Size examples:
 ```
 
 CHD/PBP can sometimes have minor artifacts, but if they work for you, they're usually the better option.
+
+📚 UNAI Variant
+===============
+
+### Downscale
+it has nice option called downscale, this helpful for low-end devices, as some games may require higher quality, 
+but this option reduce it to the minimum which suppose to help to get more frames and faster gameplay.
+
+<img width="750" alt="image" src="https://github.com/user-attachments/assets/a4c692e4-36ea-4356-8659-eaf7fa64bf62" />
+
+### Skip Frames
+If you have serious slow down, the skip frame is very effective but will reduce fps smooth, 
+so only use it if you don't have another option.
